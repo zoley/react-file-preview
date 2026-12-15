@@ -8,5 +8,5 @@ export const HtmlViewer=(props)=>{
   if(loading) return <Loading/>
   if(error) return <div role="alert">{error}</div>
 
-  return <iframe title="HTML 文档预览" srcDoc={content} style={{display:'block',width:'100%',height:'100%',border:0}}/>
+  return <iframe title="HTML 文档预览" srcDoc={content} sandbox="" referrerPolicy="no-referrer" style={{display:'block',width:'100%',height:'100%',border:0}}/>
 }
